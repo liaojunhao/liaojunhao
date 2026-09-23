@@ -30,7 +30,7 @@ Currently building - **[React Ydesign](https://ydesign.dev/)**. It's live!
 
 | 🌐 Website | 💼 Resume | ⚫️ X | 🐙 GitHub | 📧 Email |
 | :----------: | :--------: | :--------: | :-------: | :------: |
-| [blog](https://liaojunhao.github.io/) | [@Junhao Liao](https://github.com/liaojunhao) | [@Junhao Liao](https://x.com/andywanghu55058) | [@Junhao Liao](https://github.com/liaojunhao) | [460200123@qq.com](mailto:460200123@qq.com) |
+| [blog](https://liaojunhao.github.io/) | [@Junhao Liao](https://r.easycv.cn/liaojunhao) | [@Junhao Liao](https://x.com/andywanghu55058) | [@Junhao Liao](https://github.com/liaojunhao) | [460200123@qq.com](mailto:460200123@qq.com) |
 
 ---
 
