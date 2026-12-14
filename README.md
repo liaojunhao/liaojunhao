@@ -5,7 +5,7 @@ I’m a web developer and designer who strives to build high-quality web experie
 ---
 
 ## 👨‍💻 Work In Progress
-Currently building - **[React Ydesign](https://ydesign.dev/)**. It's live!
+Currently building - **[ydesign](https://ydesign.dev/)**. It's live!
 
 ## 🛠️ Tech Stack
 
@@ -19,9 +19,9 @@ Currently building - **[React Ydesign](https://ydesign.dev/)**. It's live!
 
 ## 🚀 Featured Projects
 
-- **[React Ydesign](https://ydesign.dev/cn/docs/editor/)**  
+- **[React Editor](https://ydesign.dev/cn/docs/editor/)**  
   An open-source collection of highly customizable React components and a design template editor.
-- **[Vue Ydesign](https://ydesign.dev/cn/docs/editor/)**  
+- **[Vue Editor](https://ydesign.dev/cn/docs/editor/)**  
   The Vue implementation of the Ydesign editor — a highly customizable Vue component toolkit for building and editing design templates.
 
 ---
